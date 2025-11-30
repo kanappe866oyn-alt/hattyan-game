@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+
+    <title>My Icon Game</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div id="game-background"></div>
+
+    <div id="game-header">
+
+        <h1 id="game-title">Loading...</h1>
+
+        <div id="message-area">
+
+            <p class="message-text">操作: 左右で移動、ジャンプボタンで跳ぶ</p>
+
+        </div>
+
+    </div>
+
+
+
+    <canvas id="gameCanvas" width="600" height="400"></canvas>
+
+
+
+    <div id="ui-container">
+
+        <div class="controls-left">
+
+            <button id="left-btn" class="control-btn">⬅️</button>
+
+            <button id="right-btn" class="control-btn">➡️</button>
+
+        </div>
+
+        <div class="controls-right">
+            <button id="action-btn" class="control-btn action-btn">🔫</button>
+            <button id="jump-btn" class="control-btn jump-btn">JUMP</button>
+
+        </div>
+
+    </div>
+
+
+
+    <div id="share-container" style="display: none;">
+
+        <button id="retry-btn" class="share-btn retry-btn-style">🔄 もう一度遊ぶ</button>
+
+        <button id="title-btn" class="share-btn">タイトルへ</button>
+
+    </div>
+
+
+
+    <script src="js/config.js"></script>
+    <script src="js/Player.js"></script>
+    <script src="js/Levels.js"></script>
+    <script src="js/game.js"></script>
+
+</body>
+
+</html>
